@@ -1,12 +1,18 @@
 <a href="https://clickyotter.github.io/"><img src="./assets/otter-lake.svg" width="100%" alt="ClickyOtter · 进入深夜工作台，逛逛我的个人主页"></a>
 
+你好，我是 **ClickyOtter**。我做开源工具，也用代码和 AI 做音乐视频。欢迎来[深夜工作台](https://clickyotter.github.io/)看看我的作品。
+
 ### <img src="./assets/loretrail.svg" width="33" alt=""> 知迹 LoreTrail
 
-**「上次上传报 403，最后是怎么修好的？」**
+**上次上传报 403，最后是怎么修好的？**
 
-忘了在哪个工具里聊过？用知迹在本地搜遍 Codex、Claude Code 等工具的历史对话，回到原话，存下解决方案。
+记得解法，却忘了在哪个 AI 助手里聊过？知迹会自动发现本地会话，按工具分组，支持 Codex、Claude Code、DeepSeek Harness 等 **26 类来源**。把有用的决定存下来，下次从结论点回当时那条消息。
 
-[**试搜「上传 403」**](https://clickyotter.github.io/loretrail/#demo) · [源码](https://github.com/clickyotter/loretrail) · [个人主页](https://clickyotter.github.io/)
+Windows 和 macOS 都能用。默认配色「光轨」沿用官网的青蓝紫，也可以导入 VS Code 与 DSH 主题中的静态配色。
+
+[**试搜「上传 403」**](https://clickyotter.github.io/loretrail/#demo) · [下载桌面版](https://clickyotter.github.io/loretrail/#start) · [逛主题市场](https://clickyotter.github.io/loretrail/#themes) · [看源码](https://github.com/clickyotter/loretrail)
+
+### 另外两件作品
 
 <p align="center">
   <a href="https://clickyotter.github.io/ai-music-video-skill/#demo"><img width="49%" src="./assets/music-tape.svg" alt="AI Music Video Skill · 看 16 秒卡点 MV"></a>
