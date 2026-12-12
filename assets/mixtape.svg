@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="620" height="228" viewBox="0 0 620 228" role="img">
+<title>AI MUSIC VIDEO · 看 16 秒卡点 MV</title>
+<style>
+text{font-family:"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
+.mono{font-family:Consolas,Menlo,monospace;font-weight:bold;letter-spacing:3px}
+@media (prefers-reduced-motion:no-preference){
+.spark{animation:spark 4s ease-in-out infinite}
+.cursor{animation:cursor 1.8s steps(1) infinite}
+.meteor{animation:flight 9s linear infinite}
+@keyframes spark{0%,100%{opacity:.22}50%{opacity:.98}}
+@keyframes cursor{0%,72%{opacity:1}73%,99%{opacity:.15}}
+@keyframes flight{0%,76%,87%,100%{opacity:0}76%{transform:translate(5px,-4px)}79%{opacity:.94}87%,100%{transform:translate(-194px,104px)}}
+}
+</style>
+<defs>
+<clipPath id="frame"><rect width="620" height="228" rx="21"/></clipPath>
+<path id="star" d="M-2 -10h4v6h2v2h6v4H4v2H2v6h-4V4h-2V2h-6v-4h6v-2h2Z"/>
+<path id="out" d="M0 20 20 0M2 0h18v18" stroke-width="4" fill="none"/>
+</defs>
+<defs>
+<radialGradient id="bg" cx=".8" cy=".45" r=".82"><stop stop-color="#633049"/><stop offset="1" stop-color="#211730"/></radialGradient>
+<pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><rect width="2" height="2" fill="#ffcb80" opacity=".12"/></pattern>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="620" height="228" fill="url(#bg)"/><rect width="620" height="228" fill="url(#dots)"/>
+<text x="34" y="85" class="mono" fill="#ffcb80" font-size="25">AI MUSIC VIDEO</text>
+<text x="32" y="153" fill="#fff7ee" font-size="40" font-weight="bold">看 16 秒卡点 MV</text>
+<use xlink:href="#out" x="320" y="126" stroke="#ffcb80"/>
+<g transform="translate(380 54) scale(0.79)" fill="#ffcb80"><use class="spark" style="animation-delay:-2s" xlink:href="#star"/></g><g transform="translate(572 188) scale(0.6)" fill="#ffcb80"><use class="spark" style="animation-delay:-0.7s" xlink:href="#star"/></g><g transform="translate(391 175) scale(0.43)" fill="#ffcb80"><use class="spark" style="animation-delay:-1.2s" xlink:href="#star"/></g>
+<g transform="translate(407 63) rotate(-9 80 46)" shape-rendering="crispEdges">
+<path fill="#0e102a" stroke="#110d24" stroke-width="10" d="M0 10H10V0H147V10H157V96H147V106H10V96H0Z"/>
+<path fill="#ff905f" d="M0 10H10V0H147V10H157V96H147V106H10V96H0Z"/>
+<path fill="#ffcb81" d="M0 10H10V0H147V7H10V95H0Z"/><path fill="#ce5162" d="M147 10H157V96H147V106H10V96H147Z"/>
+<path fill="#ffe6b6" d="M16 14H141V73H16Z"/><path fill="#e96562" d="M16 36H141V65H16Z"/>
+<path stroke="#b44754" stroke-width="4" d="M23 24H90M113 24H133"/>
+<rect x="31" y="34" width="95" height="35" rx="18" fill="#221c3a"/>
+<path fill="#926083" d="M67 45H91V57H67Z"/>
+<path fill="#502942" d="M26 106L36 81H121L131 106Z"/><path fill="#fdbe88" d="M34 106L41 87H116L123 106Z"/>
+<circle fill="#ffe6b6" cx="49" cy="51" r="11"/><path fill="#372237" d="M44 46h10v10h-10ZM45 94h8v8h-8Z"/><circle fill="#ffe6b6" cx="108" cy="51" r="11"/><path fill="#372237" d="M103 46h10v10h-10ZM104 94h8v8h-8Z"/>
+<path d="M112 -14v-26l22-6v26" fill="none" stroke-width="6" stroke="#ffca76"/><path fill="#ffca76" d="M100 -21h15v11h-15ZM122 -27h15v11h-15Z"/></g>
+</g></svg>
