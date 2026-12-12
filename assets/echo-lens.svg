@@ -2,7 +2,7 @@
 <title>ECHOLENS  回声镜 · 体验视频复盘</title>
 <style>
 .small{display:none}
-@media (max-width:560px){.big{display:none}.small{display:inline}}
+@media (max-width:320px){.big{display:none}.small{display:inline}}
 
 text{font-family:"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
 .mono{font-family:Consolas,Menlo,monospace;font-weight:bold;letter-spacing:3px}
