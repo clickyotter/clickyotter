@@ -8,7 +8,9 @@
 
 记得解法，却忘了在哪个 AI 助手里聊过？知迹会自动发现本地会话，按工具分组，支持 Codex、Claude Code、DeepSeek Harness 等 **26 类来源**。把有用的决定存下来，下次从结论点回当时那条消息。
 
-Windows 和 macOS 都能用。默认配色「光轨」沿用官网的青蓝紫，也可以导入 VS Code 与 DSH 主题中的静态配色。
+我给知迹加了可选的 [AI 助手](https://clickyotter.github.io/loretrail/#ai)。选几条消息，用自己的模型提炼决定和待办。每条草稿都能对照原话，确认后才保存。
+
+支持 Windows 和 macOS，可导入 VS Code 与 DSH 主题的静态配色。
 
 [**试搜「上传 403」**](https://clickyotter.github.io/loretrail/#demo) · [下载桌面版](https://clickyotter.github.io/loretrail/#start) · [逛主题市场](https://clickyotter.github.io/loretrail/#themes) · [看源码](https://github.com/clickyotter/loretrail)
 
