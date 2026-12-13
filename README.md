@@ -10,9 +10,9 @@
 
 我给知迹加了可选的 [AI 助手](https://clickyotter.github.io/loretrail/#ai)。选几条消息，用自己的模型提炼决定和待办。每条草稿都能对照原话，确认后才保存。
 
-支持 Windows 和 macOS，可导入 VS Code 与 DSH 主题的静态配色。
+习惯在终端工作？解压[独立 CLI](https://clickyotter.github.io/loretrail/#cli)，试试 `./loretrail-cli recall "上传 403" --sessions`。示例里有两条 Codex 记录和一条 Claude Code 复测清单。也可以[接入 Codex](https://github.com/clickyotter/loretrail/blob/main/docs/cli.md)，只分享一个项目的知识。
 
-[**试搜「上传 403」**](https://clickyotter.github.io/loretrail/#demo) · [下载桌面版](https://clickyotter.github.io/loretrail/#start) · [逛主题市场](https://clickyotter.github.io/loretrail/#themes) · [看源码](https://github.com/clickyotter/loretrail)
+[**试搜「上传 403」**](https://clickyotter.github.io/loretrail/#demo) · [下载 Windows 或 Mac 版](https://clickyotter.github.io/loretrail/#start) · [逛主题市场](https://clickyotter.github.io/loretrail/#themes) · [看源码](https://github.com/clickyotter/loretrail)
 
 ### 另外两件作品
 
